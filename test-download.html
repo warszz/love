@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Download Feature</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .test-btn {
+            padding: 10px 20px;
+            margin: 10px 0;
+            background: #ff6b8a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .test-btn:hover {
+            background: #ff5a7e;
+        }
+        .log {
+            background: #f5f5f5;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 3px solid #ff6b8a;
+            font-family: monospace;
+            font-size: 12px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Test Download Feature</h1>
+        
+        <h2>Test Case 1: Direct Download</h2>
+        <button class="test-btn" onclick="testDirectDownload()">Test Direct Download</button>
+        
+        <h2>Test Case 2: Fetch & Blob Download</h2>
+        <button class="test-btn" onclick="testFetchDownload()">Test Fetch Download</button>
+        
+        <h2>Test Case 3: Check if images exist</h2>
+        <button class="test-btn" onclick="checkImageExistence()">Check Image Files</button>
+        
+        <h2>Console Log:</h2>
+        <div class="log" id="log"></div>
+    </div>
+
+    <script>
+        const logDiv = document.getElementById('log');
+        
+        function addLog(message) {
+            console.log(message);
+            logDiv.innerHTML += message + '<br>';
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+        
+        function testDirectDownload() {
+            addLog('=== Testing Direct Download ===');
+            const imageUrl = 'images/a1.jpg';
+            const link = document.createElement('a');
+            link.href = imageUrl;
+            link.download = 'a1.jpg';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            addLog('✓ Direct download initiated for: ' + imageUrl);
+        }
+        
+        async function testFetchDownload() {
+            addLog('=== Testing Fetch & Blob Download ===');
+            const imageUrl = 'images/a1.jpg';
+            
+            try {
+                addLog('Fetching: ' + imageUrl);
+                const response = await fetch(imageUrl);
+                addLog('Response status: ' + response.status);
+                
+                if (!response.ok) {
+                    throw new Error('HTTP error! status: ' + response.status);
+                }
+                
+                const blob = await response.blob();
+                addLog('Blob size: ' + blob.size + ' bytes');
+                
+                const blobUrl = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = blobUrl;
+                link.download = 'a1.jpg';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                
+                setTimeout(() => URL.revokeObjectURL(blobUrl), 100);
+                addLog('✓ Fetch & blob download completed');
+            } catch (error) {
+                addLog('✗ Error: ' + error.message);
+            }
+        }
+        
+        async function checkImageExistence() {
+            addLog('=== Checking Image Files ===');
+            const images = ['a1.jpg', 'a22.jpg', 'a3.jpg', 'a4.jpg', 'a5.jpg'];
+            
+            for (const img of images) {
+                try {
+                    const response = await fetch('images/' + img, { method: 'HEAD' });
+                    addLog((response.ok ? '✓' : '✗') + ' images/' + img + ' (status: ' + response.status + ')');
+                } catch (error) {
+                    addLog('✗ images/' + img + ' - Error: ' + error.message);
+                }
+            }
+        }
+    </script>
+</body>
+</html>

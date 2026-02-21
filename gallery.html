@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galeri Foto Kenangan Cinta Kita">
+    <title>Galeri Kenangan 📸 - Cinta Kita</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📸</text></svg>">
+</head>
+<body>
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <span class="floating-heart">💕</span>
+        <span class="floating-heart">💖</span>
+        <span class="floating-heart">💗</span>
+        <span class="floating-heart">💝</span>
+        <span class="floating-heart">💘</span>
+        <span class="floating-heart">❤️</span>
+        <span class="floating-star">✨</span>
+        <span class="floating-star">⭐</span>
+        <span class="floating-star">🌟</span>
+        <span class="floating-star">💫</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Our<span>Love</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="kenangan-tahun-1.html">Tahun 1</a></li>
+            <li><a href="kenangan-tahun-2.html">Tahun 2</a></li>
+            <li><a href="kenangan-tahun-3.html">Tahun 3</a></li>
+            <li><a href="gallery.html" class="active">Galeri</a></li>
+        </ul>
+    </nav>
+
+    <!-- Gallery Page Content -->
+    <main class="gallery-page">
+        <!-- Page Header -->
+        <header class="page-header">
+            <h1 class="page-title">Galeri Cinta Kita</h1>
+            <p class="page-subtitle">Setiap foto menyimpan ribuan kenangan indah</p>
+            <div class="decorative-line"></div>
+        </header>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-container">
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item">
+                    <img src="images/a1.jpg" alt="Kenangan Indah 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Senyummu adalah sinar matahariku</p>
+                            <button class="download-photo-btn" data-image="images/a1.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item">
+                    <img src="images/a22.jpg" alt="Kenangan Indah 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Bersamamu, setiap hari adalah petualangan</p>
+                            <button class="download-photo-btn" data-image="images/a22.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item">
+                    <img src="images/a3.jpg" alt="Kenangan Indah 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Cinta kita seperti dongeng yang nyata</p>
+                            <button class="download-photo-btn" data-image="images/a3.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item">
+                    <img src="images/a4.jpg" alt="Kenangan Indah 4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Tawa kita adalah musik terindah</p>
+                            <button class="download-photo-btn" data-image="images/a4.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item">
+                    <img src="images/a5.jpg" alt="Kenangan Indah 5" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kamu adalah bagian terbaik dari hariku</p>
+                            <button class="download-photo-btn" data-image="images/a5.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item">
+                    <img src="images/a6.jpg" alt="Kenangan Indah 6" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Pelukanmu adalah rumahku</p>
+                            <button class="download-photo-btn" data-image="images/a6.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="gallery-item">
+                    <img src="images/a7.jpg" alt="Kenangan Indah 7" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Mata kita berbicara bahasa cinta</p>
+                            <button class="download-photo-btn" data-image="images/a7.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="gallery-item">
+                    <img src="images/a8.jpg" alt="Kenangan Indah 8" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Setiap momen bersamamu berharga</p>
+                            <button class="download-photo-btn" data-image="images/a8.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 9 -->
+                <div class="gallery-item">
+                    <img src="images/a9.jpg" alt="Kenangan Indah 9" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kamu adalah impian yang menjadi nyata</p>
+                            <button class="download-photo-btn" data-image="images/a9.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 10 -->
+                <div class="gallery-item">
+                    <img src="images/a10.jpg" alt="Kenangan Indah 10" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Cinta kita abadi sepanjang waktu</p>
+                            <button class="download-photo-btn" data-image="images/a10.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 11 -->
+                <div class="gallery-item">
+                    <img src="images/a11.jpg" alt="Kenangan Indah 11" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kamu adalah alasan aku tersenyum</p>
+                            <button class="download-photo-btn" data-image="images/a11.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 12 -->
+                <div class="gallery-item">
+                    <img src="images/a12.jpg" alt="Kenangan Indah 12" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Bersama kita bisa hadapi segalanya</p>
+                            <button class="download-photo-btn" data-image="images/a12.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Items Q (q1.jpg - q67.jpg) -->
+                <!-- Gallery Item Q1 -->
+                <div class="gallery-item">
+                    <img src="images/q1.jpg" alt="Kenangan indah kami #1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #1</p>
+                            <button class="download-photo-btn" data-image="images/q1.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q2 -->
+                <div class="gallery-item">
+                    <img src="images/q2.jpg" alt="Kenangan indah kami #2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #2</p>
+                            <button class="download-photo-btn" data-image="images/q2.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q3 -->
+                <div class="gallery-item">
+                    <img src="images/q3.jpg" alt="Kenangan indah kami #3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #3</p>
+                            <button class="download-photo-btn" data-image="images/q3.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q4 -->
+                <div class="gallery-item">
+                    <img src="images/q4.jpg" alt="Kenangan indah kami #4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #4</p>
+                            <button class="download-photo-btn" data-image="images/q4.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q5 -->
+                <div class="gallery-item">
+                    <img src="images/q5.jpg" alt="Kenangan indah kami #5" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #5</p>
+                            <button class="download-photo-btn" data-image="images/q5.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q6 -->
+                <div class="gallery-item">
+                    <img src="images/q6.jpg" alt="Kenangan indah kami #6" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #6</p>
+                            <button class="download-photo-btn" data-image="images/q6.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q7 -->
+                <div class="gallery-item">
+                    <img src="images/q7.jpg" alt="Kenangan indah kami #7" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #7</p>
+                            <button class="download-photo-btn" data-image="images/q7.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q8 -->
+                <div class="gallery-item">
+                    <img src="images/q8.jpg" alt="Kenangan indah kami #8" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #8</p>
+                            <button class="download-photo-btn" data-image="images/q8.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q9 -->
+                <div class="gallery-item">
+                    <img src="images/q9.jpg" alt="Kenangan indah kami #9" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #9</p>
+                            <button class="download-photo-btn" data-image="images/q9.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q10 -->
+                <div class="gallery-item">
+                    <img src="images/q10.jpg" alt="Kenangan indah kami #10" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #10</p>
+                            <button class="download-photo-btn" data-image="images/q10.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q11 -->
+                <div class="gallery-item">
+                    <img src="images/q11.jpg" alt="Kenangan indah kami #11" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #11</p>
+                            <button class="download-photo-btn" data-image="images/q11.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q12 -->
+                <div class="gallery-item">
+                    <img src="images/q12.jpg" alt="Kenangan indah kami #12" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #12</p>
+                            <button class="download-photo-btn" data-image="images/q12.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q13 -->
+                <div class="gallery-item">
+                    <img src="images/q13.jpg" alt="Kenangan indah kami #13" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #13</p>
+                            <button class="download-photo-btn" data-image="images/q13.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q14 -->
+                <div class="gallery-item">
+                    <img src="images/q14.jpg" alt="Kenangan indah kami #14" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #14</p>
+                            <button class="download-photo-btn" data-image="images/q14.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q15 -->
+                <div class="gallery-item">
+                    <img src="images/q15.jpg" alt="Kenangan indah kami #15" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #15</p>
+                            <button class="download-photo-btn" data-image="images/q15.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q16 -->
+                <div class="gallery-item">
+                    <img src="images/q16.jpg" alt="Kenangan indah kami #16" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #16</p>
+                            <button class="download-photo-btn" data-image="images/q16.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q17 -->
+                <div class="gallery-item">
+                    <img src="images/q17.jpg" alt="Kenangan indah kami #17" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #17</p>
+                            <button class="download-photo-btn" data-image="images/q17.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q18 -->
+                <div class="gallery-item">
+                    <img src="images/q18.jpg" alt="Kenangan indah kami #18" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #18</p>
+                            <button class="download-photo-btn" data-image="images/q18.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q19 -->
+                <div class="gallery-item">
+                    <img src="images/q19.jpg" alt="Kenangan indah kami #19" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #19</p>
+                            <button class="download-photo-btn" data-image="images/q19.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q20 -->
+                <div class="gallery-item">
+                    <img src="images/q20.jpg" alt="Kenangan indah kami #20" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #20</p>
+                            <button class="download-photo-btn" data-image="images/q20.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q21 -->
+                <div class="gallery-item">
+                    <img src="images/q21.jpg" alt="Kenangan indah kami #21" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #21</p>
+                            <button class="download-photo-btn" data-image="images/q21.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q22 -->
+                <div class="gallery-item">
+                    <img src="images/q22.jpg" alt="Kenangan indah kami #22" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #22</p>
+                            <button class="download-photo-btn" data-image="images/q22.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q23 -->
+                <div class="gallery-item">
+                    <img src="images/q23.jpg" alt="Kenangan indah kami #23" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #23</p>
+                            <button class="download-photo-btn" data-image="images/q23.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q24 -->
+                <div class="gallery-item">
+                    <img src="images/q24.jpg" alt="Kenangan indah kami #24" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #24</p>
+                            <button class="download-photo-btn" data-image="images/q24.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q25 -->
+                <div class="gallery-item">
+                    <img src="images/q25.jpg" alt="Kenangan indah kami #25" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #25</p>
+                            <button class="download-photo-btn" data-image="images/q25.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q26 -->
+                <div class="gallery-item">
+                    <img src="images/q26.jpg" alt="Kenangan indah kami #26" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #26</p>
+                            <button class="download-photo-btn" data-image="images/q26.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q27 -->
+                <div class="gallery-item">
+                    <img src="images/q27.jpg" alt="Kenangan indah kami #27" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #27</p>
+                            <button class="download-photo-btn" data-image="images/q27.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q28 -->
+                <div class="gallery-item">
+                    <img src="images/q28.jpg" alt="Kenangan indah kami #28" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #28</p>
+                            <button class="download-photo-btn" data-image="images/q28.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q29 -->
+                <div class="gallery-item">
+                    <img src="images/q29.jpg" alt="Kenangan indah kami #29" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #29</p>
+                            <button class="download-photo-btn" data-image="images/q29.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q30 -->
+                <div class="gallery-item">
+                    <img src="images/q30.jpg" alt="Kenangan indah kami #30" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #30</p>
+                            <button class="download-photo-btn" data-image="images/q30.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q31 -->
+                <div class="gallery-item">
+                    <img src="images/q31.jpg" alt="Kenangan indah kami #31" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #31</p>
+                            <button class="download-photo-btn" data-image="images/q31.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q32 -->
+                <div class="gallery-item">
+                    <img src="images/q32.jpg" alt="Kenangan indah kami #32" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #32</p>
+                            <button class="download-photo-btn" data-image="images/q32.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q33 -->
+                <div class="gallery-item">
+                    <img src="images/q33.jpg" alt="Kenangan indah kami #33" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #33</p>
+                            <button class="download-photo-btn" data-image="images/q33.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q34 -->
+                <div class="gallery-item">
+                    <img src="images/q34.jpg" alt="Kenangan indah kami #34" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #34</p>
+                            <button class="download-photo-btn" data-image="images/q34.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q35 -->
+                <div class="gallery-item">
+                    <img src="images/q35.jpg" alt="Kenangan indah kami #35" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #35</p>
+                            <button class="download-photo-btn" data-image="images/q35.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q36 -->
+                <div class="gallery-item">
+                    <img src="images/q36.jpg" alt="Kenangan indah kami #36" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #36</p>
+                            <button class="download-photo-btn" data-image="images/q36.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q37 -->
+                <div class="gallery-item">
+                    <img src="images/q37.jpg" alt="Kenangan indah kami #37" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #37</p>
+                            <button class="download-photo-btn" data-image="images/q37.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q38 -->
+                <div class="gallery-item">
+                    <img src="images/q38.jpg" alt="Kenangan indah kami #38" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #38</p>
+                            <button class="download-photo-btn" data-image="images/q38.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q39 -->
+                <div class="gallery-item">
+                    <img src="images/q39.jpg" alt="Kenangan indah kami #39" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #39</p>
+                            <button class="download-photo-btn" data-image="images/q39.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q40 -->
+                <div class="gallery-item">
+                    <img src="images/q40.jpg" alt="Kenangan indah kami #40" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #40</p>
+                            <button class="download-photo-btn" data-image="images/q40.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q41 -->
+                <div class="gallery-item">
+                    <img src="images/q41.jpg" alt="Kenangan indah kami #41" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #41</p>
+                            <button class="download-photo-btn" data-image="images/q41.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q42 -->
+                <div class="gallery-item">
+                    <img src="images/q42.jpg" alt="Kenangan indah kami #42" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #42</p>
+                            <button class="download-photo-btn" data-image="images/q42.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q43 -->
+                <div class="gallery-item">
+                    <img src="images/q43.jpg" alt="Kenangan indah kami #43" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #43</p>
+                            <button class="download-photo-btn" data-image="images/q43.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q44 -->
+                <div class="gallery-item">
+                    <img src="images/q44.jpg" alt="Kenangan indah kami #44" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #44</p>
+                            <button class="download-photo-btn" data-image="images/q44.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q45 -->
+                <div class="gallery-item">
+                    <img src="images/q45.jpg" alt="Kenangan indah kami #45" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #45</p>
+                            <button class="download-photo-btn" data-image="images/q45.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q46 -->
+                <div class="gallery-item">
+                    <img src="images/q46.jpg" alt="Kenangan indah kami #46" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #46</p>
+                            <button class="download-photo-btn" data-image="images/q46.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q47 -->
+                <div class="gallery-item">
+                    <img src="images/q47.jpg" alt="Kenangan indah kami #47" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #47</p>
+                            <button class="download-photo-btn" data-image="images/q47.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q48 -->
+                <div class="gallery-item">
+                    <img src="images/q48.jpg" alt="Kenangan indah kami #48" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #48</p>
+                            <button class="download-photo-btn" data-image="images/q48.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q49 -->
+                <div class="gallery-item">
+                    <img src="images/q49.jpg" alt="Kenangan indah kami #49" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #49</p>
+                            <button class="download-photo-btn" data-image="images/q49.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q50 -->
+                <div class="gallery-item">
+                    <img src="images/q50.jpg" alt="Kenangan indah kami #50" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #50</p>
+                            <button class="download-photo-btn" data-image="images/q50.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q51 -->
+                <div class="gallery-item">
+                    <img src="images/q51.jpg" alt="Kenangan indah kami #51" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #51</p>
+                            <button class="download-photo-btn" data-image="images/q51.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q52 -->
+                <div class="gallery-item">
+                    <img src="images/q52.jpg" alt="Kenangan indah kami #52" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #52</p>
+                            <button class="download-photo-btn" data-image="images/q52.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q53 -->
+                <div class="gallery-item">
+                    <img src="images/q53.jpg" alt="Kenangan indah kami #53" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #53</p>
+                            <button class="download-photo-btn" data-image="images/q53.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q54 -->
+                <div class="gallery-item">
+                    <img src="images/q54.jpg" alt="Kenangan indah kami #54" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #54</p>
+                            <button class="download-photo-btn" data-image="images/q54.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q55 -->
+                <div class="gallery-item">
+                    <img src="images/q55.jpg" alt="Kenangan indah kami #55" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #55</p>
+                            <button class="download-photo-btn" data-image="images/q55.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q56 -->
+                <div class="gallery-item">
+                    <img src="images/q56.jpg" alt="Kenangan indah kami #56" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #56</p>
+                            <button class="download-photo-btn" data-image="images/q56.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q57 -->
+                <div class="gallery-item">
+                    <img src="images/q57.jpg" alt="Kenangan indah kami #57" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #57</p>
+                            <button class="download-photo-btn" data-image="images/q57.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q58 -->
+                <div class="gallery-item">
+                    <img src="images/q58.jpg" alt="Kenangan indah kami #58" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #58</p>
+                            <button class="download-photo-btn" data-image="images/q58.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q59 -->
+                <div class="gallery-item">
+                    <img src="images/q59.jpg" alt="Kenangan indah kami #59" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #59</p>
+                            <button class="download-photo-btn" data-image="images/q59.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q60 -->
+                <div class="gallery-item">
+                    <img src="images/q60.jpg" alt="Kenangan indah kami #60" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #60</p>
+                            <button class="download-photo-btn" data-image="images/q60.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q61 -->
+                <div class="gallery-item">
+                    <img src="images/q61.jpg" alt="Kenangan indah kami #61" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #61</p>
+                            <button class="download-photo-btn" data-image="images/q61.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q62 -->
+                <div class="gallery-item">
+                    <img src="images/q62.jpg" alt="Kenangan indah kami #62" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #62</p>
+                            <button class="download-photo-btn" data-image="images/q62.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q63 -->
+                <div class="gallery-item">
+                    <img src="images/q63.jpg" alt="Kenangan indah kami #63" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #63</p>
+                            <button class="download-photo-btn" data-image="images/q63.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q64 -->
+                <div class="gallery-item">
+                    <img src="images/q64.jpg" alt="Kenangan indah kami #64" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #64</p>
+                            <button class="download-photo-btn" data-image="images/q64.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q65 -->
+                <div class="gallery-item">
+                    <img src="images/q65.jpg" alt="Kenangan indah kami #65" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #65</p>
+                            <button class="download-photo-btn" data-image="images/q65.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q66 -->
+                <div class="gallery-item">
+                    <img src="images/q66.jpg" alt="Kenangan indah kami #66" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #66</p>
+                            <button class="download-photo-btn" data-image="images/q66.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item Q67 -->
+                <div class="gallery-item">
+                    <img src="images/q67.jpg" alt="Kenangan indah kami #67" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <p class="gallery-caption">Kenangan indah kami #67</p>
+                            <button class="download-photo-btn" data-image="images/q67.jpg" title="Unduh foto" onclick="downloadPhotoInline(this.getAttribute('data-image'))">💾</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Download Section -->
+        <section class="download-section">
+            <h3>💾 Simpan Kenangan Kita</h3>
+            <p>Unduh semua foto kenangan indah kita dalam satu file ZIP. Setiap foto adalah bagian dari kisah cinta kita yang tak ternilai.</p>
+            <button class="download-btn">
+                <span>📥</span> Unduh Semua Kenangan
+            </button>
+        </section>
+
+        <!-- Romantic Message -->
+        <section style="margin-top: 60px; text-align: center; padding: 0 20px;">
+            <div style="max-width: 700px; margin: 0 auto; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); padding: 40px; border-radius: 25px; border: 1px solid rgba(255,255,255,0.1);">
+                <p style="font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: #ffd700; margin-bottom: 20px;">
+                    ✨ Pesan Dariku ✨
+                </p>
+                <p style="font-size: 1.1rem; line-height: 1.9; color: rgba(255,255,255,0.9);">
+                    Setiap foto di galeri ini adalah bukti bahwa cinta kita nyata dan indah. 
+                    Aku berharap kita bisa terus menambah koleksi foto-foto indah ini 
+                    di tahun-tahun yang akan datang. Terima kasih telah menjadi 
+                    bagian terpenting dalam hidupku. 
+                    <strong style="color: #ff9a9e;">Aku mencintaimu, hari ini, esok, dan selamanya.</strong>
+                </p>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <section style="text-align: center; margin-top: 50px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="kenangan-tahun-3.html" class="btn btn-secondary">
+                <span>💕</span> Kembali ke Tahun 3
+            </a>
+            <a href="index.html" class="btn btn-primary">
+                <span>🏠</span> Kembali ke Beranda
+            </a>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <button class="lightbox-prev">&#10094;</button>
+            <img class="lightbox-img" src="" alt="Gallery Image">
+            <button class="lightbox-next">&#10095;</button>
+            <p class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 40px 20px; position: relative; z-index: 10;">
+        <p style="font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: rgba(255,255,255,0.8);">
+            Dibuat dengan ❤️ untukmu
+        </p>
+        <p style="font-size: 0.9rem; color: rgba(255,255,255,0.6); margin-top: 10px;">
+            i
+        </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
